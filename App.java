@@ -1,0 +1,33 @@
+package rattytouille;
+
+/**
+ * Welcome to the App class! This is where everything begins.
+ */
+public class App {
+
+  /**
+   * When you run the program, this "main" method gets called first automatically. You'll
+   * see that everything starts from this method!
+   */
+  public static void main(String[] args) {
+    // This line prints a greeting into the console
+    System.out.println("Welcome to Rattytouille!");
+
+    // Here we make a new instance of Chef, and we store it in a variable
+    // named kevin. Hop over to Chef.java to see what's going on there.
+    Chef kevin = new Chef("Kevin");
+
+    // Here we call Kevin to make chili
+    kevin.makeFood("chili");
+
+    // Here we make a new instance of Chef, we named it Jim
+    Chef jim = new Chef("Jim");
+
+    // Here we call Jim to make ceviche
+    jim.makeFood("ceviche");
+
+
+    // This line exits the program.
+    System.exit(0);
+  }
+}

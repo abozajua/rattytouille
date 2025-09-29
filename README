@@ -1,0 +1,95 @@
+RATTYTOUILLE README
+
+Put your answers to the written questions here.
+Do NOT include your cslogin or any other identifying information.
+
+
+==========
+Question 0
+==========
+Have you filled out the form?
+Answer: Yes
+
+Summary of the collaboration policy and rationale:
+Answer: The collaboration policy relies on the students' independence to learn. We are not allowed to either share our
+        code or some details of it. Labs are collaborative. Mini assignments are collaborative too but the best way is
+        to share general concepts and ideas. We are allowed to ask for help to ATA and peers but just about the lectures
+        and general theory. We can come to the TA's office hours to more detailed advice.
+
+==========
+Question 1
+==========
+Welcome to Rattytouille!
+Answer: public static void main(String[] args) {
+            System.out.println("Welcome to Rattytouille!");
+        }
+
+
+A new Chef named Kevin has been made.
+Answer: public void createChef(String name) {
+            System.out.println("A new Chef named " + name + " has been made.");
+        }
+
+Washing hands, putting on an apron, and prepping the kitchen…
+Answer: public void getReady() {
+            System.out.println("Washing hands, putting on an apron, and prepping the " +"kitchen...");
+        }
+
+
+==========
+Question 2
+==========
+add
+Answer: method name
+
+firstNum
+Answer: parameter name
+
+secondNum
+Answer: parameter name
+
+return firstNum + secondNum;
+Answer: method definition/body
+
+
+==========
+Question 4
+==========
+What is samBot?
+Answer: an instance (receiver)
+
+What is moveForward?
+Answer: the method
+
+What is 3?
+Answer: its parameter
+
+
+==========
+Question 6
+==========
+What lines print out in the console?
+Line 1: Welcome to Rattytouille!
+Line 2: A new Chef named Kevin has been made.
+Line 3: Washing hands, putting on an apron, and prepping the kitchen...
+Line 4: Making chili!
+Line 5: A new Chef named Jim has been made.
+Line 6: Washing hands, putting on an apron, and prepping the kitchen...
+
+
+==========
+Question 7
+==========
+
+What text fills in the blank?
+Answer: Welcome to Rattytouille!
+        Exception in thread "main" java.lang.NullPointerException
+                at rattytouille.App.main(App.java:21)
+
+
+==========
+
+How many hours did you spend on this assignment?
+Answer: 3 hours
+
+==========
